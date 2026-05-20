@@ -1,0 +1,35 @@
+# ==========================================
+# KIỂM TOÁN HÓA ĐƠN CA RIKKEI STORE
+# ==========================================
+
+print("--- KIỂM TOÁN HÓA ĐƠN CA RIKKEI STORE ---")
+
+# Nhập số lượng hóa đơn
+invoice_count = int(input("Nhập số lượng hóa đơn trong ca: "))
+
+# Nhập hóa đơn đầu tiên
+first_invoice = int(input("Nhập giá trị hóa đơn thứ 1: "))
+
+# Gán giá trị ban đầu cho Max và Min
+max_invoice = first_invoice
+min_invoice = first_invoice
+
+# Nhập các hóa đơn còn lại
+for invoice_number in range(2, invoice_count + 1):
+
+    invoice_value = int(
+        input(f"Nhập giá trị hóa đơn thứ {invoice_number}: ")
+    )
+
+    # Tìm hóa đơn lớn nhất
+    if invoice_value > max_invoice:
+        max_invoice = invoice_value
+
+    # Tìm hóa đơn nhỏ nhất
+    if invoice_value < min_invoice:
+        min_invoice = invoice_value
+
+# Hiển thị kết quả
+print("\n--- KẾT QUẢ KIỂM TOÁN CA RIKKEI STORE ---")
+print("Hóa đơn có giá trị cao nhất:", max_invoice, "VND")
+print("Hóa đơn có giá trị thấp nhất:", min_invoice, "VND")
